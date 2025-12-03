@@ -1,0 +1,21 @@
+print("WELOCOME TO THE CALORIE TRACKER!")
+meals=[]
+calories=[]
+n=int(input("Enter number of meals:"))
+for i in range (n):
+    meal_name=input(f"Enter the Meal {i+1} Name:\n")
+    calorie_amt=float(input(f"Enter the calorie of {meal_name}:\n"))
+    meals.append(meal_name)
+    calories.append(calorie_amt)
+    total_calories= float(sum(calories))
+print("\nMeal Name\tCalories\n")
+for i  in range(n):
+    print(f"{meals[i]}\t\t {calories[i] }")
+print("\nTotal Calories Intake\t\t:",total_calories) 
+avg=(total_calories/n)
+print("Average of Day:",avg) 
+limit=float(input("Enter your daily calorie limit:\n"))
+if total_calories>limit:
+    print("WARNING! COUNT YOUR CALORIES!!")
+else:
+    print("SUCCESS:)WITHIN THE LIMIT")
